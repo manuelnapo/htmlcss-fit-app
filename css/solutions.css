@@ -1,0 +1,87 @@
+/* Effetto hover sulle stat cards */
+
+.stats-grid:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    position: relative;
+    top: -5px;
+}
+
+/* Evidenziare il secondo piano allenamento */
+
+.workout-section .workout-plan:nth-child(3) {
+    border-left: 5px solid orange;
+    background-color: rgb(252, 252, 153);
+}
+
+/* Bordi verdi per primo e ultimo esercizio */
+
+.exercise-item:first-child,
+.exercise-item:last-child {
+    border-left: 5px solid green;
+    background-color: rgb(201, 253, 201);
+}
+
+/* Focus sui campi input */
+
+input:focus,
+select:focus {
+    border: 1px solid blue;
+    box-shadow: 0 4px 5px blue;
+}
+
+/* Miglioramenti al button */
+
+.save-btn:hover {
+    background-color: blue;
+    box-shadow: 0 4px 5px blue;
+    position: relative;
+    top: -2px;
+}
+
+/* Percentuale nella barra di progresso */
+
+.progress-fill::before {
+    content: "65%";
+    color: white;
+    text-align: right;
+    line-height: 1;
+    position: absolute;
+    right: 0px;
+    font-size: 0.7em;
+}
+
+/* Migliorie alla navigazione*/
+
+.nav-item:hover {
+    color: #5050fd;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.705);
+}
+
+.nav-item:first-child {
+    color: #5050fd;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.705);
+}
+
+/* PARTE BONUS */
+
+/* Evidenziare la terza stat card */
+.stats-grid:last-child {
+    background: linear-gradient(90deg, #6879E3, #7354AE);
+}
+
+.stats-grid:last-child * {
+    color: white;
+}
+
+/* Icona fulmine negli esercizi pari */
+
+.exercise-item:nth-child(2n)::before {
+    content: "⚡";
+}
+
+/* Icona fuoco sul primo stats-grid */
+
+.stats-grid:first-child::before {
+    content: "🔥";
+    font-size: 2em;
+}
